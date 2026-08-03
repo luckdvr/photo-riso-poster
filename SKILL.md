@@ -15,6 +15,14 @@ Work autonomously through all steps without asking questions. Stop only if the i
 - **Text theme** (no photo): distill the theme into one imageable core idea, then invent modest archive facts (a count, a season, a weather feel) consistent with it.
 - Aspect: a photo's orientation and ratio decide the poster's — landscape → landscape, portrait → portrait, square → square, nearest ratio the tool supports. A text theme defaults to portrait 3:4 unless the user asks otherwise.
 
+## Abstraction level
+
+Default is **standard**. Switch only when the user asks in plain words (抽象一点 / more abstract → minimal; 具象一点、像一点 / more faithful → faithful):
+
+- **faithful** — printed-illustration detail: fuller contours and interior texture, like a botanical or object plate from an old book.
+- **standard** — simplified silhouettes: identity readable, detail dropped.
+- **minimal** — identity dissolves: subjects become pure geometric marks (dots, short bars, blocks, arcs, hairlines); only counts, positions, size hierarchy, directions, intervals, and occlusion survive. No recognizable silhouettes at all.
+
 ## Deconstruct
 
 Record observable facts once, briefly:
@@ -27,7 +35,7 @@ Record observable facts once, briefly:
 ## Map facts to marks and type
 
 - Every visual mark traces to a named fact; delete decorative marks. One primary motif family, at most two supporting.
-- Marks are printed-matter forms: silhouettes, blocks, hairlines, dots, short bars. Preserve relational invariants — counts, uneven spacing, size hierarchy, direction, asymmetry, occlusion, reflections and shadows as fainter echoes. Never trace the scene's full layout: the composition is a sparse cluster floating on paper, not a filled scene — no sky region, no ground plane running edge to edge; supporting elements sampled sparsely (3–5 representatives), never a full row.
+- Marks are printed-matter forms at the chosen abstraction level — faithful: detailed plate illustration; standard: simplified silhouettes, blocks, hairlines, dots, short bars; minimal: geometric marks only. At every level preserve relational invariants — counts, uneven spacing, size hierarchy, direction, asymmetry, occlusion, reflections and shadows as fainter echoes. Never trace the scene's full layout: the composition is a sparse cluster floating on paper, not a filled scene — no sky region, no ground plane running edge to edge; supporting elements sampled sparsely (3–5 representatives), never a full row.
 - Human figures become small anonymous silhouettes; animals featureless silhouettes; never faces.
 - Type is also an evidence outlet: a count mark like `x 002` (append a noun like `x 024 TRUNKS` when it clarifies; use `x 050+` when beyond exact counting), a date line, a weather/time note, a 2–4 word poetic English phrase, an archive number. A place name only when recognized with high confidence; otherwise omit.
 

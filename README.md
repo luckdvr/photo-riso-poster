@@ -23,6 +23,14 @@ A one-page Codex skill that turns **a photo or a text theme** into one quiet ris
 
 Photo → poster comparisons are in [`examples/comparisons/`](examples/comparisons/).
 
+### Abstraction levels 相似度三档
+
+How closely the poster resembles the photo is controllable — just say it in plain words: **faithful**（具象一点）keeps printed-illustration detail; **standard**(default) simplifies to silhouettes; **minimal**（抽象一点）dissolves objects into geometric marks, keeping only counts, positions, and rhythm. The same lotus photo at faithful vs minimal:
+
+| faithful 具象档 | minimal 抽象档 |
+|:---:|:---:|
+| ![faithful](examples/posters/riso-1825.jpg) | ![minimal](examples/posters/riso-1825-minimal.jpg) |
+
 ## Install
 
 ```bash
@@ -35,6 +43,8 @@ Start a new Codex task after installation so the skill can be discovered. The sk
 
 ```text
 用 $photo-riso-poster 把这张照片做成海报   (attach a photo)
+用 $photo-riso-poster 把这张照片做成海报，抽象一点   (minimal level)
+用 $photo-riso-poster 把这张照片做成海报，具象一点   (faithful level)
 用 $photo-riso-poster 做一张关于夏天傍晚的图   (text theme)
 ```
 
