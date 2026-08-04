@@ -31,6 +31,16 @@ How closely the poster resembles the photo is controllable — just say it in pl
 |:---:|:---:|
 | ![faithful](examples/posters/riso-1825.jpg) | ![minimal](examples/posters/riso-1825-minimal.jpg) |
 
+### Ask for a likeness 想更像就直说
+
+The default poster abstracts your subject into printed shapes. When you want the actual creature, garment, or building on the page, say so in plain words — *"make the dog look like this dog"*, *"keep the building recognizable"* — and the analysis sharpens accordingly. No extra syntax, no settings:
+
+默认出图会把主体概括成印刷形体。想要"就是这只狗、这件衣服、这栋楼"，直接说人话即可——**"狗要像本狗"**、**"楼要认得出来"**——分析会随之写细，不需要任何额外语法或开关：
+
+| default 默认 | with "make the dog look like this dog" 加一句"狗要像本狗" |
+|:---:|:---:|
+| ![default](examples/posters/riso-4369-default.jpg) | ![likeness](examples/posters/riso-4369-likeness.jpg) |
+
 ## Install
 
 ```bash
