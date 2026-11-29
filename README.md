@@ -1,5 +1,7 @@
 # Photo Riso Poster
 
+[![在 Socialistic 上在线试用 Photo Riso Poster](https://socialistic.ai/api/embed/photo-riso-poster-2d06b2?lang=zh)](https://socialistic.ai/zh/skill/photo-riso-poster-2d06b2?utm_source=github&utm_medium=pr&utm_campaign=gpt-image-2-design-taste-social-leads&utm_content=badge)
+
 ![Photo Riso Poster](poster.jpg)
 
 A one-page Codex skill that turns **a photo or a text theme** into one quiet riso-print archive poster — evidence-based abstraction in a 2–3 ink risograph style, on paper whose temperature follows the photo.
